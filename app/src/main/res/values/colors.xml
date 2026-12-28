@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Светлая тема -->
+    <color name="teal_primary">#FF00796B</color>
+    <color name="teal_primary_dark">#FF004D40</color>
+    <color name="teal_container">#FFB2DFDB</color>
+    <color name="orange_accent">#FFFF6F00</color>
+    <color name="light_background">#FFF4F7F7</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_on_surface">#FF1B1F1F</color>
+    <color name="light_outline">#FF9AA7A7</color>
+
+    <!-- Тёмная тема -->
+    <color name="dark_primary">#FF4DB6AC</color>
+    <color name="dark_on_primary">#FF00201C</color>
+    <color name="dark_container">#FF00504A</color>
+    <color name="dark_accent">#FFFFB74D</color>
+    <color name="dark_background">#FF101414</color>
+    <color name="dark_surface">#FF1C2222</color>
+    <color name="dark_on_surface">#FFE6ECEC</color>
+    <color name="dark_outline">#FF6B7B7B</color>
+
+    <!-- Статусы броней -->
+    <color name="status_new">#FF1E88E5</color>
+    <color name="status_confirmed">#FF2E9D4A</color>
+    <color name="status_done">#FF7A8585</color>
+    <color name="status_cancelled">#FFE0453A</color>
+</resources>

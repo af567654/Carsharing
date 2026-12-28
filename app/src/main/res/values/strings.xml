@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Каршеринг</string>
+
+    <!-- Общие действия -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Изменить</string>
+    <string name="add">Добавить</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="list_empty">Список пуст</string>
+
+    <!-- Авторизация -->
+    <string name="auth_title_login">Вход в аккаунт</string>
+    <string name="auth_title_register">Регистрация</string>
+    <string name="auth_subtitle">Аренда автомобилей по часам</string>
+    <string name="auth_switch_to_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="auth_switch_to_login">Уже есть аккаунт? Войти</string>
+    <string name="auth_demo_hint">Демо: demo / demo123 · Администратор: admin / admin123</string>
+    <string name="action_login">Войти</string>
+    <string name="action_register">Зарегистрироваться</string>
+    <string name="action_logout">Выйти из аккаунта</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_full_name">Имя и фамилия</string>
+    <string name="hint_phone">Телефон</string>
+    <string name="register_success">Регистрация успешна</string>
+
+    <!-- Ошибки валидации -->
+    <string name="error_empty_login">Введите логин</string>
+    <string name="error_empty_password">Введите пароль</string>
+    <string name="error_empty_name">Введите имя</string>
+    <string name="error_password_short">Пароль должен быть не короче %1$d символов</string>
+    <string name="error_phone">Некорректный номер телефона</string>
+    <string name="error_login_taken">Такой логин уже занят</string>
+    <string name="error_invalid_credentials">Неверный логин или пароль</string>
+    <string name="error_required">Поле обязательно для заполнения</string>
+    <string name="error_year">Год от %1$d до %2$d</string>
+    <string name="error_price">Введите цену больше нуля</string>
+    <string name="error_seats">Количество мест от 1 до %1$d</string>
+    <string name="error_plate_taken">Автомобиль с таким номером уже есть</string>
+    <string name="error_service_exists">Такая услуга уже существует</string>
+    <string name="error_rating">Поставьте оценку</string>
+    <string name="error_generic">Что-то пошло не так, попробуйте ещё раз</string>
+    <string name="error_past_time">Нельзя забронировать на прошедшее время</string>
+    <string name="error_car_busy">Автомобиль уже занят на это время. Выберите другое время</string>
+
+    <!-- Навигация -->
+    <string name="nav_cars">Автомобили</string>
+    <string name="nav_bookings">Поездки</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_admin">Админ</string>
+
+    <string-array name="booking_tabs">
+        <item>Активные</item>
+        <item>История</item>
+    </string-array>
+
+    <string-array name="admin_tabs">
+        <item>Автопарк</item>
+        <item>Брони</item>
+        <item>Услуги</item>
+    </string-array>
+
+    <!-- Каталог -->
+    <string name="search_hint">Марка, модель или номер</string>
+    <string name="all_categories">Все категории</string>
+    <string name="cars_not_found">Ничего не найдено</string>
+    <string name="car_plate_fmt">Госномер: %1$s</string>
+    <string name="car_info_fmt">%1$s • %2$d г. • %3$d мест • %4$s</string>
+    <string name="price_per_hour_fmt">%1$d ₽/час</string>
+    <string name="price_fmt">%1$d ₽</string>
+    <string name="no_rating">Пока нет оценок</string>
+    <string name="rating_fmt">★ %1$.1f (%2$d)</string>
+    <string name="car_available">Доступен</string>
+    <string name="car_unavailable">Недоступен</string>
+
+    <!-- Детали автомобиля -->
+    <string name="car_details">Об автомобиле</string>
+    <string name="action_book">Забронировать</string>
+    <string name="add_review">Оставить отзыв</string>
+    <string name="reviews_title">Отзывы</string>
+    <string name="no_reviews">Отзывов пока нет</string>
+    <string name="hint_comment">Ваш отзыв</string>
+    <string name="review_added">Спасибо за отзыв!</string>
+
+    <!-- Бронирование -->
+    <string name="booking_title">Бронирование</string>
+    <string name="booking_start_label">Начало аренды</string>
+    <string name="booking_hours_fmt">Длительность: %1$d ч</string>
+    <string name="booking_services_title">Дополнительные услуги</string>
+    <string name="service_checkbox_fmt">%1$s — %2$d ₽</string>
+    <string name="booking_breakdown_fmt">Аренда: %1$d ₽\nСкидка (от 8 часов): −%2$d ₽\nДоп. услуги: %3$d ₽</string>
+    <string name="booking_total_fmt">Итого: %1$d ₽</string>
+    <string name="action_confirm_booking">Подтвердить</string>
+    <string name="booking_created">Бронь создана</string>
+
+    <!-- Мои поездки -->
+    <string name="booking_car_fmt">%1$s (%2$s)</string>
+    <string name="booking_services_fmt">Услуги: %1$s</string>
+    <string name="booking_no_services">Без дополнительных услуг</string>
+    <string name="booking_user_fmt">Клиент: %1$s</string>
+    <string name="booking_total_short_fmt">%1$d ₽</string>
+    <string name="period_same_day_fmt">%1$s, %2$s – %3$s (%4$d ч)</string>
+    <string name="period_diff_fmt">%1$s – %2$s (%3$d ч)</string>
+    <string name="cancel_booking">Отменить бронь</string>
+    <string name="confirm_cancel_fmt">Отменить бронь автомобиля %1$s?</string>
+    <string name="booking_cancelled">Бронь отменена</string>
+    <string name="change_status">Статус</string>
+    <string name="status_changed">Статус изменён</string>
+
+    <!-- Статусы -->
+    <string name="status_new">Новая</string>
+    <string name="status_confirmed">Подтверждена</string>
+    <string name="status_done">Завершена</string>
+    <string name="status_cancelled">Отменена</string>
+
+    <!-- Профиль -->
+    <string name="profile_title">Мой профиль</string>
+    <string name="profile_login_fmt">Логин: %1$s</string>
+    <string name="profile_role_fmt">Роль: %1$s</string>
+    <string name="role_client">Клиент</string>
+    <string name="role_admin">Администратор</string>
+    <string name="profile_saved">Профиль сохранён</string>
+    <string name="profile_dark_theme">Тёмная тема</string>
+
+    <!-- Администратор -->
+    <string name="admin_title">Панель администратора</string>
+    <string name="add_car">Добавить автомобиль</string>
+    <string name="edit_car">Изменить автомобиль</string>
+    <string name="hint_brand">Марка</string>
+    <string name="hint_model">Модель</string>
+    <string name="hint_year">Год выпуска</string>
+    <string name="hint_plate">Госномер</string>
+    <string name="hint_category">Категория (Эконом, Комфорт…)</string>
+    <string name="hint_price">Цена за час, ₽</string>
+    <string name="hint_seats">Количество мест</string>
+    <string name="hint_fuel">Тип топлива</string>
+    <string name="hint_description">Описание</string>
+    <string name="car_saved">Автомобиль сохранён</string>
+    <string name="car_deleted">Автомобиль удалён</string>
+    <string name="confirm_delete_title">Подтверждение удаления</string>
+    <string name="confirm_delete_car_fmt">Удалить автомобиль %1$s вместе с его бронями и отзывами?</string>
+    <string name="add_service">Новая услуга</string>
+    <string name="hint_service_name">Название услуги</string>
+    <string name="hint_service_price">Цена, ₽</string>
+    <string name="service_added">Услуга добавлена</string>
+    <string name="service_deleted">Услуга удалена</string>
+    <string name="confirm_delete_service_fmt">Удалить услугу «%1$s»?</string>
+
+    <!-- Начальные данные -->
+    <string name="seed_admin_name" translatable="false">Администратор</string>
+    <string name="seed_user_name" translatable="false">Иван Петров</string>
+</resources>

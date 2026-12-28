@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/status_new"
+        android:title="@string/status_new" />
+    <item
+        android:id="@+id/status_confirmed"
+        android:title="@string/status_confirmed" />
+    <item
+        android:id="@+id/status_done"
+        android:title="@string/status_done" />
+    <item
+        android:id="@+id/status_cancelled"
+        android:title="@string/status_cancelled" />
+</menu>

@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.properties
+
+# Локальные настройки
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Сборки (APK публикуется в GitHub Releases, а не в репозитории)
+*.apk
+*.aab
+*.ap_
+
+# Файлы системы
+.DS_Store
+Thumbs.db
+
+# Ключи подписи
+*.jks
+*.keystore
+
+# Логи
+*.log
